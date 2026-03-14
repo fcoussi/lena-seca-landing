@@ -1,3 +1,4 @@
+
 export default function App() {
   const beneficios = [
     {
@@ -29,14 +30,14 @@ export default function App() {
     },
   ];
 
-  const zonas = ["Valdivia", "Paillaco", "La Unión", "Sectores cercanos"];
+  const zonas = ["Malalhue", "Melefquen", "Lanco", "Panguipulli"];
 
   return (
     <div className="min-h-screen bg-amber-50 text-stone-800">
       <header className="border-b border-stone-200 bg-white">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-4 sm:px-6">
           <div>
-            <h1 className="text-lg font-bold sm:text-xl">Leña Sur</h1>
+            <h1 className="text-lg font-bold sm:text-xl">Leña Alhuemanque</h1>
             <p className="text-xs text-stone-500 sm:text-sm">
               Venta de leña seca a domicilio
             </p>
@@ -114,6 +115,8 @@ export default function App() {
             </div>
           </div>
         </section>
+
+
 
         <section className="bg-white py-14">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
@@ -224,47 +227,10 @@ export default function App() {
 
       <footer className="border-t border-stone-200 bg-white">
         <div className="mx-auto max-w-6xl px-4 py-6 text-center text-sm text-stone-500 sm:px-6">
-          © 2026 Leña Sur - Venta de leña seca a domicilio
+          © 2026 Leña Alhuemanque - Venta de leña seca a domicilio
         </div>
       </footer>
     </div>
   );
 }
 
-
-/*import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
-
-function App() {
-  const [count, setCount] = useState(0)
-
-  return (
-    <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.jsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
-    </>
-  )
-}
-
-export default App
-*/
