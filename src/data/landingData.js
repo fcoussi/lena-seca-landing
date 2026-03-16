@@ -1,12 +1,7 @@
-//SOLO DATOS E IMPORTACIONES DE IMÁGENES
-
 import lena_saco from "../assets/lena-saco.webp";
 import lena_camioneta from "../assets/camioneta_lena.jpg";
 import lena_camion from "../assets/camion_lena.jpg";
 import lena_presentacion from "../assets/lena_presentacion.png";
-
-export const WHATSAPP_NUMBER = "56912345678";
-export const PHONE_NUMBER = "+56991499499";
 
 export const beneficios = [
   {

@@ -1,4 +1,7 @@
-import Container from "../common/Container";
+
+import Container from "../ui/Container";
+import Button from "../ui/Button";
+import { SITE_CONFIG } from "../../constants/siteConfig";
 
 export default function Header({ whatsappLink }) {
   return (
@@ -6,21 +9,23 @@ export default function Header({ whatsappLink }) {
       <Container className="flex items-center justify-between py-4">
         <div>
           <h1 className="text-lg font-extrabold tracking-tight sm:text-xl">
-            Leña Alhuemanque
+            {SITE_CONFIG.businessName}
           </h1>
           <p className="text-xs text-stone-500 sm:text-sm">
-            Venta de leña seca a domicilio
+            {SITE_CONFIG.businessDescription}
           </p>
         </div>
 
-        <a
+        <Button
           href={whatsappLink}
           target="_blank"
           rel="noreferrer"
-          className="rounded-xl bg-green-600 px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-green-700 hover:shadow-md"
+          variant="whatsapp"
+          className="px-4 py-2 text-sm"
+          
         >
           WhatsApp
-        </a>
+        </Button>
       </Container>
     </header>
   );

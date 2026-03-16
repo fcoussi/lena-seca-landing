@@ -1,3 +1,4 @@
+
 export default function BenefitCard({ titulo, descripcion }) {
   return (
     <article className="rounded-3xl border border-stone-200 bg-white p-7 shadow-sm transition hover:-translate-y-1 hover:shadow-lg">

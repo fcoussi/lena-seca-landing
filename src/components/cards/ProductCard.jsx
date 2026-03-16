@@ -1,11 +1,16 @@
+
+import Button from "../ui/Button";
+
 export default function ProductCard({ producto, whatsappLink }) {
   return (
-    <article className="group overflow-hidden rounded-3xl border border-stone-200 bg-white shadow-md transition hover:-translate-y-1 hover:shadow-xl">
+    //<article className="group overflow-hidden rounded-3xl border border-stone-200 bg-white shadow-md transition hover:-translate-y-1 hover:shadow-xl">
+     <article className="group overflow-hidden rounded-3xl border border-stone-200/70 bg-white/90 shadow-md shadow-stone-200/40 transition duration-300 hover:-translate-y-1 hover:shadow-xl">
       <div className="overflow-hidden">
         <img
           src={producto.imagen}
           alt={producto.nombre}
-          className="h-72 w-full object-cover transition duration-500 group-hover:scale-105"
+        
+          className="h-72 w-full object-cover transition duration-500 ease-out group-hover:scale-105"
         />
       </div>
 
@@ -15,14 +20,15 @@ export default function ProductCard({ producto, whatsappLink }) {
           {producto.detalle}
         </p>
 
-        <a
+        <Button
           href={whatsappLink}
           target="_blank"
           rel="noreferrer"
-          className="mt-6 inline-flex items-center justify-center rounded-2xl bg-stone-800 px-5 py-3 font-semibold text-white transition hover:bg-stone-900"
+          variant="dark"
+          className="mt-6 px-5 py-3"
         >
           Consultar formato
-        </a>
+        </Button>
       </div>
     </article>
   );

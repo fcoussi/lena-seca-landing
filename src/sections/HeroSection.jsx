@@ -1,4 +1,6 @@
-import Container from "../components/common/Container";
+
+import Container from "../components/ui/Container";
+import Button from "../components/ui/Button";
 
 export default function HeroSection({ heroImage, whatsappLink }) {
   return (
@@ -9,32 +11,30 @@ export default function HeroSection({ heroImage, whatsappLink }) {
             Leña seca para calefacción
           </span>
 
-          <h2 className="mt-5 max-w-2xl text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl md:text-6xl">
+          <h2 className="mt-5 max-w-2xl text-4xl font-black leading-[1.05] tracking-tight sm:text-5xl md:text-6xl">
             Leña seca a domicilio, rápida, confiable y rendidora
           </h2>
 
-          <p className="mt-5 max-w-xl text-base leading-7 text-stone-600 sm:text-lg">
+          <p className="mt-5 max-w-xl text-base leading-8 text-stone-600 sm:text-lg">
             Venta de leña seca para estufa y calefacción. Atención rápida,
             coordinación directa y formatos pensados para lo que realmente
             necesita tu hogar.
           </p>
 
-          <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-            <a
+         <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+            <Button
               href={whatsappLink}
               target="_blank"
               rel="noreferrer"
-              className="rounded-2xl bg-orange-600 px-6 py-3.5 text-center font-semibold text-white shadow-md transition hover:bg-orange-700 hover:shadow-lg"
+              variant="primary"
+              className="rounded-2xl bg-orange-600 px-6 py-3.5 text-center font-semibold text-white shadow-md transition duration-300 hover:-translate-y-0.5 hover:bg-orange-700 hover:shadow-lg"
             >
               Pedir por WhatsApp
-            </a>
+            </Button>
 
-            <a
-              href="#productos"
-              className="rounded-2xl border border-stone-300 bg-white px-6 py-3.5 text-center font-semibold text-stone-800 transition hover:bg-stone-50"
-            >
+            <Button href="#productos" variant="secondary">
               Ver formatos
-            </a>
+            </Button>
           </div>
 
           <div className="mt-8 grid max-w-lg grid-cols-1 gap-3 sm:grid-cols-3">
