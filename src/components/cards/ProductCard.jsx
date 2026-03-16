@@ -10,7 +10,8 @@ export default function ProductCard({ producto, whatsappLink }) {
           src={producto.imagen}
           alt={producto.nombre}
         
-          className="h-72 w-full object-cover transition duration-500 ease-out group-hover:scale-105"
+          className="h-52 w-full object-cover sm:h-60 md:h-72 transition duration-500 ease-out group-hover:scale-105"
+          
         />
       </div>
 
